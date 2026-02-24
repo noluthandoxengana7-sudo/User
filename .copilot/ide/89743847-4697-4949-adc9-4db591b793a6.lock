@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-83b7af2f-c6a8-40c8-92e0-cdbd92367fd3.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 403a1411-4e35-4279-909b-9d50ab8e90c6"
+  },
+  "pid": 44072,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1771926295228,
+  "workspaceFolders": [
+    "c:\\Users\\User\\Website-Group2"
+  ],
+  "isTrusted": true
+}
